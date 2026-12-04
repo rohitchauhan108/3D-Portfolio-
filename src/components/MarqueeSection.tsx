@@ -21,7 +21,6 @@ const MARQUEE_IMAGES = [
   'https://motionsites.ai/assets/hero-new-era-preview-CocuDUm9.gif',
   'https://motionsites.ai/assets/hero-wealth-preview-B70idl_u.gif',
   'https://motionsites.ai/assets/hero-luminex-preview-CxOP7ce6.gif',
-  'https://motionsites.ai/assets/hero-celestia-preview-0yO3jXO8.gif',
 ];
 
 const ROW_1_BASE = MARQUEE_IMAGES.slice(0, 11);
